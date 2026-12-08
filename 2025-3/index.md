@@ -87,4 +87,4 @@ Si, Datta, Manusha, Tajwarh, Isaiah, Aniswar <br/>
 #### [Black Hole Eater](https://ahsan-muzaheed.github.io/black-hole-eater/)
 <a href="https://ahsan-muzaheed.github.io/black-hole-eater/" target="_blank"><img src="./art/black-hole-eater.gif" alt="Animation of a game." width="256"/></a><br/> 
 Ali Ahsan Muhummad Muzaheed, Sanzida Akter, Shabhan George <br/> 
-[Release v1.0](https://github.com/NMSU-CS-CS371/dgd-game-jam-4-group-6/releases/tag/v1.0)
+[Release release1](https://github.com/NMSU-CS-CS371/dgd-game-jam-4-group-6/releases/tag/release1)
