@@ -83,3 +83,8 @@ Nana, Uziah, Si, Naziya, Tajwar
 <a href="https://steel-5255.github.io/DesertSwarm/" target="_blank"><img src="./art/DesertSwarm.gif" alt="Animation of a game." width="256"/></a><br/> 
 Si, Datta, Manusha, Tajwarh, Isaiah, Aniswar <br/> 
 [Release v1.0](https://github.com/NMSU-Digital-Game-Design/game-jam-4-swarmingsandman/releases/tag/Release)
+
+#### [Black Hole Eater](https://ahsan-muzaheed.github.io/black-hole-eater/)
+<a href="https://ahsan-muzaheed.github.io/black-hole-eater/" target="_blank"><img src="./art/black-hole-eater.gif" alt="Animation of a game." width="256"/></a><br/> 
+Ali Ahsan Muhummad Muzaheed, Sanzida Akter, Shabhan George <br/> 
+[Release release1](https://github.com/NMSU-CS-CS371/dgd-game-jam-4-group-6/releases/tag/release1)
